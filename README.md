@@ -9,7 +9,7 @@ distance and assess collision risks under limited
 computational resources.
 
 ### Key Features
-- Real-time camera input processing
+- Recorded video processing and simulated decisions
 - Obstacle detection using YOLO
 - Monocular depth estimation
 - Semantic segmentation

@@ -1,0 +1,8 @@
+# For video processing only. These direct dependencies are unpinned.
+numpy
+opencv-python
+openvino
+Pillow
+torch
+transformers
+ultralytics
